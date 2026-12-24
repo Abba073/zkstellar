@@ -15,7 +15,7 @@
     "@zksoroban/sdk": "file:../sdk",
     "@stellar/stellar-sdk": "^17.1.0",
     "circomlib": "^2.0.5",
-    "snarkjs": "^0.7.5"
+    "snarkjs": "^0.8.1"
   },
   "devDependencies": {
     "@types/node": "^22.15.0",
